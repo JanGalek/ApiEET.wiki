@@ -1,7 +1,4 @@
 
-Nette extension
----------------
-
 you register extension to your neon config
 ```neon
 extensions: 
